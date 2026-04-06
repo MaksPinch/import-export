@@ -1,0 +1,28 @@
+{
+  "name": "import-export-project",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/MaksPinch/import-export#readme",
+  "bugs": {
+    "url": "https://github.com/MaksPinch/import-export/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaksPinch/import-export.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "start": "webpack serve --mode development",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "babel-loader": "^10.1.1",
+    "html-webpack-plugin": "^5.6.6",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^7.0.2",
+    "webpack-dev-server": "^5.2.3"
+  }
+}
